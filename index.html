@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kady Manecha – Portfolio</title>
+
+    <!-- Boxicons -->
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="intro.css">
+
+    <!-- Smooth scroll -->
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        section {
+            padding-top: 80px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="logo">KADY MANECHA DIOMANDE.</div>
+
+    <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <!-- Dark mode button -->
+    <i class='bx bx-moon' id="darkbtn"></i>
+</nav>
+
+<!-- ========================= HOME ========================= -->
+<section class="container" id="home">
+
+    <div class="main">
+
+        <!-- Social icons -->
+        <div class="social">
+            <a href="https://www.linkedin.com/in/kady-manecha-diomande-367069371" target="_blank" style="--socialAni:1">
+                <i class='bx bxl-linkedin'></i>
+            </a>
+
+            <a href="#" target="_blank" style="--socialAni:2">
+                <i class='bx bxl-instagram'></i>
+            </a>
+
+            <a href="https://github.com/KadyManechaDiomande/MY-FIRST-PROJECT" target="_blank" style="--socialAni:3">
+                <i class='bx bxl-github'></i>
+            </a>
+        </div>
+
+        <!-- Text -->
+        <div class="detail">
+            <h1>Hi, I'm <span>Kady</span></h1>
+            <h3>Management Information Systems</h3>
+            <p>
+                I’m an MIS student seeking an internship in IT or data.
+                For my first internship, I’m focusing on IT support or IT operations to build a strong technical foundation, 
+                while growing toward data roles in the future.
+
+            <div class="btn">
+                <a href="KADY_MANECHA_DIOMAND1_RESUME[1].pdf" download>
+                    <button>Download CV</button>
+                </a>
+            </div>
+        </div>
+
+        <!-- Right side image -->
+        <div class="img-sec">
+            <div class="images">
+                <img src="myphoto.png" class="img-w">
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ========================= ABOUT ========================= -->
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I’m a freshman MIS student at MNSU, passionate about technology, data, and problem-solving.  
+        I’m currently building my technical and analytical skills, and I’m looking for opportunities to learn, 
+        grow, and gain hands-on experience through an internship.
+    </p>
+</section>
+
+<!-- ========================= SKILLS ========================= -->
+<section id="skills">
+    <h2>Skills</h2>
+    <ul>
+        <li>Python</li>
+        <li>Excel</li>
+        <li>HTML & CSS</li>
+        <li>Machine Learning Basics</li>
+        <li>Microsoft Office</li>
+    </ul>
+</section>
+
+<!-- ========================= PORTFOLIO ========================= -->
+<section id="portfolio">
+    <h2>Portfolio</h2>
+    <p>Projects coming soon...</p>
+</section>
+
+<!-- ========================= CONTACT ========================= -->
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Email: manecha.diomande@mnsu.edu</p>
+</section>
+
+<!-- DARK MODE JS -->
+<script>
+const darkbtn = document.getElementById("darkbtn");
+const body = document.body;
+
+const isDarkMode = localStorage.getItem("darkMode");
+
+if (isDarkMode) {
+    body.classList.add("dark-mode");
+}
+
+darkbtn.addEventListener("click", () => {
+    body.classList.toggle("dark-mode");
+
+    if (body.classList.contains("dark-mode")) {
+        localStorage.setItem("darkMode", "enabled");
+    } else {
+        localStorage.removeItem("darkMode");
+    }
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,193 @@
+/* ===== GLOBAL ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #0f0f1a;
+    color: #e4dde6;
+    transition: 0.3s ease-in-out;
+}
+
+.dark-mode {
+    background: #61217c;
+    color: #111;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 80px;
+    position: fixed;
+    width: 100%;
+    background: transparent;
+    z-index: 100;
+}
+
+.nav-links {
+    display: flex;
+    gap: 50px;
+}
+
+.nav-links li {
+    list-style: none;
+}
+
+.nav-links a {
+    color: white;
+    font-size: 18px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #ff41b3;
+}
+
+#darkbtn {
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* ===== HERO SECTION (SUPER WIDE) ===== */
+.container {
+    width: 100%;
+    max-width: 1700px;
+    margin: 0 auto;
+    padding: 180px 100px 120px 100px;
+}
+
+.main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 120px;
+}
+
+/* ===== LEFT SIDE ===== */
+.detail {
+    max-width: 750px;
+}
+
+.detail h1 {
+    font-size: 80px;
+    font-weight: 700;
+}
+
+.detail h1 span {
+    color: #ff41b3;
+}
+
+.detail h3 {
+    font-size: 38px;
+    margin-top: -10px;
+}
+
+.detail p {
+    font-size: 20px;
+    line-height: 1.7;
+    max-width: 620px;
+    opacity: 0.9;
+    margin-top: 20px;
+}
+
+.btn button {
+    padding: 16px 45px;
+    background: #ff41b3;
+    border: none;
+    color: white;
+    border-radius: 10px;
+    font-size: 20px;
+    margin-top: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+
+}
+
+.btn button:hover {
+    transform: scale(1.06);
+}
+
+/* ===== SOCIAL ICONS ===== */
+.social {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    margin-bottom: 30px;
+}
+
+.social a i {
+    font-size: 34px;
+    color: #fff;
+    transition: 0.3s;
+}
+
+.social a i:hover {
+    background: linear-gradient(90deg, #ff41b3, #2d6bff);
+}
+
+/* ===== RIGHT SIDE (IMAGE + STADIUM) ===== */
+.img-sec {
+    position: relative;
+}
+
+.img-w {
+    width: 550px;
+    z-index: 2;
+    position: relative;
+}
+
+/* === VERTICAL MEDIUM STADIUM SHAPE === */
+.images::before {
+    content: "";
+    position: absolute;
+
+    /* SIZE */
+    width: 520px;       
+    height: 240px;      
+
+    /* COLORS */
+    background: linear-gradient(90deg, #ff41b3, #2d6bff);
+
+    /* STADIUM SHAPE */
+    border-radius: 120px;  
+
+    /* POSITION */
+    top: 150px;
+    left: -60px;
+
+    /* EFFECT */
+    z-index: 0;
+    filter: blur(2px);
+    opacity: 0.95;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1100px) {
+    .main {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .img-w {
+        width: 350px;
+    }
+
+    .images::before {
+        width: 200px;
+        height: 420px;
+        border-radius: 100px;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .detail h1 {
+        font-size: 55px;
+    }
+}
